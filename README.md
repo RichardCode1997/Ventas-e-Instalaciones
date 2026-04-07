@@ -5,7 +5,7 @@ Este ecosistema de datos en Power BI ha sido diseñado para eliminar la "brecha 
 ---
 
 ## 🚀 Demo Interactiva
-### Accede al reporte en vivo haciendo click aquia abajo:
+### Accede al reporte en vivo haciendo click aqui abajo: ⬇️
 
 <a href="https://app.powerbi.com/view?r=eyJrIjoiZDk3ODBhNzEtNjg2NS00ZTczLWI2YmUtNWQ0N2NhYWZiMjk5IiwidCI6Ijc1MDRlMzE4LThlMWUtNGQ1NS1iZmZkLTg3NWI0ZGVlODI2MCIsImMiOjR9" target="_blank">
 <img src="https://img.shields.io/badge/Power_BI-Abrir_Dashboard-yellow?style=for-the-badge&logo=powerbi&logoColor=black" alt="Power BI Report">
